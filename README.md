@@ -83,5 +83,6 @@ Sou desenvolvedor full-stack com um pé no hardware. Crio automações de IoT pa
 | 💬 | **Bots de WhatsApp** | Envio de mensagens e atendimento automático, tanto pelo WhatsApp Web quanto pela API oficial da Meta | Node.js · whatsapp-web.js · Python · Meta Cloud API |
 | 📱 | **App mobile Android e iOS** | App nativo com notificações push (equipamento offline, faturas vencendo, pagamento confirmado) e build automatizado na nuvem | Capacitor · Firebase · Codemagic |
 | ☁️ | **[Infra como código na Azure](https://github.com/duda-arch/terraform_azure)** | Provisionamento de infraestrutura na Azure com Terraform | Terraform · Azure |
+| 🔢 | **[Data Converter](https://github.com/duda-arch/data_converter)** | Calculadora desktop que converte registradores Modbus e respostas em hexadecimal de medidores para texto, inteiro e float | Python · Tkinter |
 
 ---
